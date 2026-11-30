@@ -1,6 +1,24 @@
 # Sistema de Cadastro de Produtos
 
-Abra esta pasta no IntelliJ IDEA e execute a configuração **Executar** ou o método main de `test.ProdutoTest01`. Selecione um JDK 17 ou superior se o IntelliJ solicitar um SDK.
+## Código Java
+
+[Abrir a classe principal](https://github.com/helenamamede05-prog/Sistema_Cadastro_Produtos/blob/main/src/test/ProdutoTest01.java)
+
+### Classes do projeto
+
+| Arquivo |
+| --- |
+| [Produto.java](https://github.com/helenamamede05-prog/Sistema_Cadastro_Produtos/blob/main/src/dominio/Produto.java) |
+
+### Programas e testes
+
+| Arquivo |
+| --- |
+| [ProdutoTest01.java](https://github.com/helenamamede05-prog/Sistema_Cadastro_Produtos/blob/main/src/test/ProdutoTest01.java) |
+
+## Como executar
+
+Abra o repositório no IntelliJ IDEA, marque `src` como pasta de código-fonte, selecione o JDK 17 ou superior e execute o `main` de [ProdutoTest01.java](https://github.com/helenamamede05-prog/Sistema_Cadastro_Produtos/blob/main/src/test/ProdutoTest01.java).
 
 O exemplo cadastra Teclado e Mouse, exibe estoques de R$ 750,00 e R$ 800,00, testa entradas inválidas e adiciona três teclados ao estoque.
 
